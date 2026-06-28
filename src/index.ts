@@ -69,10 +69,13 @@ export {
   TokenListModule,
   RouterModule,
   TreasuryModule,
+  RiskMetricsModule,
 } from "@/modules";
 export type { OptimalPath } from "@/modules/router";
 export type { TWAPObservation, TWAPResult } from "@/modules";
 export type { TreasuryModuleOptions } from "@/modules";
+export { RiskLabel } from "@/modules/risk-metrics";
+export type { ConcentrationRiskReport, PortfolioRiskReport } from "@/modules/risk-metrics";
 
 // Utilities
 export {

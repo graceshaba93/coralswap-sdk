@@ -8,3 +8,5 @@ export { FactoryModule } from './factory';
 export { RouterModule } from './router';
 export { TreasuryModule } from './treasury';
 export type { TreasuryModuleOptions } from './treasury';
+export { RiskMetricsModule, RiskLabel } from './risk-metrics';
+export type { ConcentrationRiskReport, PortfolioRiskReport } from './risk-metrics';
